@@ -1,0 +1,16 @@
+project:
+  type: website
+  output-dir: docs          
+  resources:
+    - images
+    - fotos
+    - config.js
+    - script.js
+
+format:
+  html:
+    theme: none             
+    minimal: true
+    css: styles.css
+    include-in-header: header.html
+    include-after-body: scripts.html

@@ -1,0 +1,320 @@
+---
+pagetitle: "Ana & Sergio · Mérida"
+lang: es
+---
+
+```{=html}
+<!--  MENÚ  -->
+<nav aria-label="Menú">
+  <a href="#inicio">Inicio</a><a href="#detalles">Detalles</a><a href="#recomendaciones">Recomendaciones</a><a href="#regalos">Mesa de regalos</a><a href="#rsvp">RSVP</a>
+</nav>
+
+<!-- Foto de portada -->
+<header class="hero" id="inicio">
+  <div class="arc">
+    <p class="inv">Con alegría los invitamos a nuestra boda</p>
+    <h1>Ana <span class="am">&amp;</span> Sergio</h1>
+    <p class="when">7 de Agosto de 2027</p>
+    <p class="place">Hacienda Yabucú · Mérida, Yucatán</p>
+  </div>
+</header>
+
+
+<section>
+  <h2>Nuestra historia</h2>
+ <div class="story">
+
+    <div class="story-content">
+      <p>
+        Nos conocimos en 2019, entre estudios y sueños por descubrir.              Desde entonces, la vida nos ha llevado por caminos inesperados:            viajes por carretera, una pandemia que nos acercó aún más y una            vida en Madagascar.
+      </p>
+
+      <p>
+        Hoy, después de tantos momentos únicos e irrepetibles, queremos
+        celebrar el comienzo de una nueva etapa con todas las
+        personas que queremos. <b>¡Bienvenidos a nuestra boda!</b>
+      </p>
+    </div>
+
+    <figure class="win story-arch">
+      <div class="sl on">
+        <img src="fotos/01.jpg" alt="Ana y Sergio">
+      </div>
+      <div class="sl">
+        <img src="fotos/02.jpg" alt="Una aventura juntos">
+      </div>
+      <div class="sl">
+        <img src="fotos/03.jpg" alt="Nuestros viajes">
+      </div>
+    </figure>
+
+  </div>
+</section>
+
+<!-- Cuenta regresiva -->
+<div class="curtain">
+<section class="count">
+  <h2>Te esperamos</h2>
+  <p class="when">7 de Agosto de 2027</p>
+  <p class="big">Faltan <b id="d">–</b> días</p>
+  <div class="row sans" role="timer" aria-live="off">
+    <div class="c"><b id="h">–</b><small>horas</small></div>
+    <div class="c"><b id="m">–</b><small>min</small></div>
+    <div class="c"><b id="s">–</b><small>seg</small></div>
+  </div>
+</section>
+</div>
+
+<!-- TARJETAS -->
+<section id="detalles">
+  <div class="wrap">
+    <h2>Detalles</h2>
+    <p class="lead">Todo lo que necesitas saber para acompañarnos.</p>
+   <div class="cards3">
+      <div class="flip"><div class="in">
+        <div class="face front"><img class="ico" alt="" src="images/hacienda3.webp"><h3>Lugar</h3><p>Ceremonia y Recepción</p><button data-flip>Ver más</button></div>
+        <div class="face back"><h3>Hacienda Yabucú</h3><p>La ceremonia civil y la fiesta se llevará a cabo en la misma Hacienda ubicada en Yabucú, Yucatán, México.</p><div class="stack"><a class="btn" href="https://maps.app.goo.gl/5BrqvfXZih2WBSDP7" target="_blank" rel="noopener">Abrir en Google Maps</a><button class="o" data-flip>Volver</button></div></div>
+      </div></div>
+      <div class="flip"><div class="in">
+        <div class="face front"><img class="ico" alt="" src="images/reloj.webp"><h3>Itinerario</h3><p>El minuto a minuto del día</p><button data-flip>Ver más</button></div>
+        <div class="face back iti"><h3>Sábado 7 de Agosto</h3>
+        <ol class="tl">
+          <li><span class="h">4:00 p. m.</span><span class="q">Ceremonia</span></li>
+          <li><span class="h">5:00 p. m.</span><span class="q">Cóctel</span></li>
+          <li><span class="h">6:30 p. m.</span><span class="q">Cena y brindis</span></li>
+          <li><span class="h">8:00 p. m.</span><span class="q">¡Empieza la fiesta!</span></li>
+          </ol>
+          <button class="o" data-flip>Volver</button>
+          </div>
+        </div>
+      </div>
+      <div class="flip" id="vestimenta"><div class="in">
+        <div class="face front"><img class="ico" alt="" src="images/guayabera.webp"><h3>Dress code</h3><p>¡Cero etiquetas! Hace calor, así que te sugerimos ropa fresca.</p><button data-flip>Ver más</button></div>
+        <div class="face back"><h3>Inspiración</h3><p>Algunas ideas de sugerencia.</p><div class="stack"><a class="btn" href="https://pin.it/4a4czNYxB" target="_blank" rel="noopener">Mujeres inspo</a><a class="btn" href="https://pin.it/7CP4kQlO9" target="_blank" rel="noopener">Hombres inspo</a><button class="o" data-flip>Volver</button></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Banda de fotos: blanco y negro a color -->
+<div class="curtain curtain-recomendaciones">
+
+  <div class="photo">
+    <div class="pic" style="--img: url('fotos/banda2.png')"></div>
+  </div>
+
+  <div class="pan-space"></div>
+</div>
+
+<section id="recomendaciones" class="sage">
+    <div class="wrap">
+      <h2>Recomendaciones</h2>
+      <p class="lead">Para que disfrutes Mérida y llegues con tranquilidad.</p>
+
+      <div class="recs">
+        <div class="rec">
+          <img class="ico" alt="" src="images/avion.webp">
+          <h3>Transporte</h3>
+          <button data-open="d1">Ver más</button>
+        </div>
+
+        <div class="rec">
+          <img class="ico" alt="" src="images/cama3.webp">
+          <h3>Hospedaje</h3>
+          <button data-open="d2">Ver más</button>
+        </div>
+
+        <div class="rec">
+          <img class="ico" alt="" src="images/piramide.webp">
+          <h3>Turismo</h3>
+          <button data-open="d3">Ver más</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+<dialog id="d2">
+  <h3>Hospedaje</h3>
+
+  <h4><b>En la Hacienda<b></h4>
+  <p>La Hacienda Yabucú tiene 35 habitaciones con un precio aproximado de 110 USD por noche en base doble. Las reservaremos en prioridad para nuestros invitados que vienen de lejos.¡Dínos en el RSVP si estás interesado!</p>
+
+  <h4><b>Si no alcanzas lugar<b></h4>
+  <p>Algunas ideas en Mérida en el Centro:</p>
+  <ul class="txt">
+    <li><a href="https://www.nh-collection.com/en/hotel/nh-collection-merida-paseo-montejo?campid=8435708&utm_campaign=generic_hotel&utm_source=google&utm_medium=cpc&utm_id=18262725588&utm_source_platform=sa360&gclsrc=aw.ds&gad_source=1&gad_campaignid=18262725588&gbraid=0AAAAAD5GqPBNyuBvjTFJbStx0oQyiGo0U&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBM7ql0zefkN6JMAuSdnxDIlSl_KFwizdIWV39XWseNL1Zq7HnKX-ghoC4h8QAvD_BwE">NH Collection Mérida Paseo Montejo</a></li>
+    <li><a href="https://www.booking.com/hotel/mx/holiday-inn-merida.es.html?label=gog235jc-10CAsooAFCG2liaXMtc3R5bGVzLW1lcmlkYS1nYWxlcmlhc0gzWANokQGIAQGYATO4AQfIAQzYAQPoAQH4AQGIAgGoAgG4Ap773tgGwAIB0gIkZjQ0MWJjNjktOTJjOC00ZmM2LWJkMGYtMjI0MmUyNzcwZGFi2AIB4AIB&sid=8463aaf96ec926d6214fbd6716e3017d&aid=356980&ucfs=1&checkin=2026-12-15&checkout=2026-12-16&dest_id=-1683102&dest_type=city&group_adults=2&no_rooms=1&group_children=0&srpvid=3670e3edddc61ba04e41d03c93508499&srepoch=1796718037&all_sr_blocks=18588901_115632091_2_34_0&highlighted_blocks=18588901_115632091_2_34_0&matching_block_id=18588901_115632091_2_34_0&nad_id=48fa9aaa-2f79-4101-bf4d-8f8c3abfc484_0&nad_cpc=0.55&nad_track=eyJhdWN0aW9uRXBvY2giOjE3OTY3MTgwMzYzMzQsInJhbmsiOjEsImtvZGRpVHJhY2tpbmdJbmZvIjoiU3lUd3lIUG1kd1ZFeFpBaXJNMlpWZkdDWnkwS3o1eEdtT2d6dmo1ZFBUWnM4djVzSm1QcEtJaWgzaDBzdloyTmR4Qm1yRXlJQ2Vzc2ZmL1g4OUxYUUNucEpZdHFtVmNkVldpYnJHSkRRQ21SUWpoTkN0RUN3QTFZN015MWlSZFk0ajJHV1RJSW5vcmRrSjJJbVlRclNoZlBJYXcrVTZEcnNwMVBnSG5LQXc2NUJ0MzYzZEdZVWp2Uk81MzBGWitZN1Q0NjBqQy94cThCWTBSanNib296dEIvcUh1cUlVSldWdHJrMXhvOGVJRDJCMTIyRFVyU01CRm5KMWxIMDJuNkptNmxnNTZoem5qSXpFb3VYN2NiWnhyZjBBdnFpcTl6Q0s0b3d0YUtXYUhiU0NsblE4WHJLM3NSVnFsYjdMQzJIZUFCbGg3UWhLSFowaDNrdldPeitPK2ZvMnhJN0pKRWlXM252S0JMbm5xZDZmT3pBSXlqcDBobGJIcWV0d2hYUG15bmRhVTQ4WWFTQWhjSmM5YWk0dWVUbWJuVmtZRlhQdlROZFI1dEhqWjZCSVZHN1MyRjVjOTBjdkRKQjVjN0ZnMXltK3dxMkh5SStDa09QVTY5NmxJUGpXdmREeUxua0dhY3JrV2FiR05ZNldDUXZaRzEveGFEZ2JIS0FFUlRqTzZUS0kwRzk4enBvMHhDeW5ETnlqMStOd0d1U1lpWDdCSml3eGdBL093a1JBeThvdlAyV3dON2tJQURUN0YzUkU2STQ0SjVJdjlzUEtPcDlqSFVlZkdxZlh2Wnh0NW5LaGRPc0lZcmdFMVNMRU16SUVMazIrdW05akE4eUZ3Q0ltcmh6L2FBSlU2SnNwNmFFSnc1emVlK2hQVGtaMnpPSWphSGRlOFFjUHFNOUJxQVU2VWo0NUU0d3VJUUpHZUcybG9NY2pIaDM4SlFJQTJxOWRMRnFVL1RhL3cwVEVKd3NIVzJRMS9iTngxRHpJT1pMenU4SzA5S0laK3M2b1RYWGVxeFVwMGpNRXExMUhvS1dXSTl2OXhBZmlVU1ZxWVhIZ2FrajdqeFJ6NXZjcXAwMHp4ZytkeUlVcTBaMWhLMVRUYTZxYlk0V2UxU3lrdGF1UmdFMFhlaHhsQ01iNk1hVC9FUDNYOEZnTStKbVJwMnpCdFQwWW5VYzFjL253VFVHU0xibzJVVlV3NDhsVkJoL25KcnJCbzdMVGNFZ3RnS2I3dXJSVFYzekpremtGdmZxTkgrOE1QU05aTFFMTk9ocm9vamt0WWMxMVo3VU9TNldBLzl3Um1ydkxNWlhhR2lacW5oNWpBNTFzc3JzTm4rRTlmczRHaDN5bUZOdHRQZWw4TVNTblhFM0RiQVNST3gzR2tqN0dnYk9LNG02MWFweFJ2bzBSV3oydC9NL1hoY0x6UytyRGtwQkJpaWpTVWFOSWN4NXRFTWNOWS9OZ0xwZEtIREd1QzduTkIzL2Y3b0kxWlBlRmMrMVJ6bFAvQjZVVTNkV0xpOFd2dFFBRGIwTjhoN292ZkcwVjNyMExDRXhSR0ZHNGQvOFp3WHU5VWtDNzdMTlpxSzhCbE9pUW9JVlEzK3phVVdLbU8ybUNBZnE1Y0NhRG5DYjJRYlR2cG15dkw0bkJGNFkvUGYxMU11MTZzQVEvZjB2TnMvWU5oMFR5SkltNHF4cHhsczdCKzBsY0E5eXhlK0p5WkhmcHdjZ0tNVC9NTGxIZ0lZdyswcHNzbU5YM3JXaUtONDBmVFFRSzB4b3BwMHBoVEhlK003VTBENkNWR3AxclRSa3NzMFc4c3lwWUhQV3pZYTN4Wmpkb3NFS3psU29IV1IwcVlKMnRwUSs5RS9LUDRGcE9RK0NGRGJ1am91M0FUa3RKU29NK1RGUExGTStJV2NuU2NFMEZzUkd5eCs2V2V5NUcwdTJveWN2NGVMa0hVRUFjSkNmcmpKcHFlcDJzN0xFNWdOZmtZU1J5K0JUNnJQdlpBQ3UwZHJRL05lS0xQenlZVTZVVkpTNktnV091WHpQOXRDVDUrU294N3J6TFhVTG95ZE5TZHRwRUd3UVFMZEZEcjVBNjRlM01yUjcrNUcrMVE4MjVmTUZDMmlXUW5VcVM5WmlDWWgvNnRIWUlaREdwa3pkdFJpYUY0SjAvZDl4MVBmZlpoM1VBdWlrbUs5TlJGVGZ2NHhnTWVlZWpTM1ViTS9qWUtoMWNIL2ZlWUJCaVl4czVHOUNqWnJKYmh5NGV0aVlFOUo0K3lOMWlvek1sZGRxbW1reng1R05XVHcvemdqNC91RVR4RmlnL05SRlVjRUlwSWQwenBURi96N0ZHdVl2QT09In0%3D&nad_placement=SR_MAP_MARKER&atlas_src=sr_iw_title">Holiday Inn Merida by IHG</a></li>
+  </ul>
+   <p><b>Algunas ideas en Mérida en otras zonas recomendadas:</b></p>
+   <ul class="txt">
+    <li><a href="https://www.booking.com/hotel/mx/ibis-styles-merida-galerias.es.html?aid=356980&label=gog235jc-10CAsooAFCG2liaXMtc3R5bGVzLW1lcmlkYS1nYWxlcmlhc0gzWANokQGIAQGYATO4AQfIAQzYAQPoAQH4AQGIAgGoAgG4Ap773tgGwAIB0gIkZjQ0MWJjNjktOTJjOC00ZmM2LWJkMGYtMjI0MmUyNzcwZGFi2AIB4AIB&sid=8463aaf96ec926d6214fbd6716e3017d&all_sr_blocks=374460501_122819174_2_1_0&checkin=2026-12-15&checkout=2026-12-16&dest_id=-1683102&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=374460501_122819174_2_1_0&hpos=1&matching_block_id=374460501_122819174_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=374460501_122819174_2_1_0__118750&srepoch=1796717985&srpvid=3670e3edddc61ba04e41d03c93508499&type=total&ucfs=1&">Ibis Styles Merida Galerias</a></li>
+    <li><a href="https://www.hotelesmision.com.mx/destino/hotel-mision-express-merida-altabrisa">Mision Express Merida Altabrisa</a></li>
+  </ul>
+  <p>Si prefieres tambien puedes buscar en <a href="https://es.airbnb.com/a/stays/M%C3%A9rida--Yucatan--Mexico?gclsrc=aw.ds&c=.pi0.pk393578423_138015649613&localized_ghost=true&gad_source=1&gad_campaignid=393578423&gbraid=0AAAAADz55Lm8XINgKE67NtGui4PKpxH-z&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyouJ9tj3MJCjY1R2Z4Qdu1qan5dUkjz583s9Mw3u1OZpc31-4d2c3owaAgWcEALw_wcB">Airbnb</a> en los pueblos cercanos a la hacienda, como Acanceh o en Mérida en zonas recomendadas : Paseo Montejo, Galerías, Altabrisa, y nos puedes preguntar.</p>
+
+  <h4><b>Transporte desde la Hacienda</b></h4>
+  <p>Los novios trataremos de ofrecer opciones para el transporte entre la Hacienda y Mérida. Te avisamos pronto.</p>
+
+  <button class="o" data-close>Cerrar</button>
+</dialog>
+
+<dialog id="d3">
+  <h3>Turismo</h3>
+
+  <h4><b>Cerca de la hacienda<b></h4>
+  <ul class="txt">
+    <li><b>Acanceh:</b> la pirámide de los Mascarones y el Palacio de los Estucos, en pleno centro del pueblo.</li>
+    <li><b>Cenotes:</b> ¡súper recomendado! Cerca de la Hacienda se encuentra la zona de cenotes más bonita de Yucatán en Homún. Se pueden visitar en un complejo turístico en "Santa Bárbara: Cenotes & Restaurant" o se toma un guía-mototaxi y se visitan cenotes alrededor (para los más aventureros) o en tu auto si rentaste.</li>
+  </ul>
+
+  <h4><b>En Mérida<b></h4>
+  <ul class="txt">
+    <li>Centro histórico, Plaza Grande y Catedral.</li>
+    <li>Paseo de Montejo, para caminar entre casonas.</li>
+    <li>Parque de la Plancha o Parque de las Américas, para caminar.</li>
+    <li>Gran Museo del Mundo Maya, para conocer la historia de los mayas.</li>
+  </ul>
+
+  <h4><b>Para comer</b></h4>
+  <ul class="txt">
+    <li><b>La Chaya Maya</b> y <b>Hacienta Teya</b>, hay varias sucursales y son los clásicos de comida yucateca.</li>
+    <li><b>Paseo 60</b> y el <b>Corredor Colinario</b>, para obtener varias opciones en el mismo lugar.</li>
+    <li><b>Taquería La Lupita</b>, en el Mercado de Santiago (cochinita, panuchos).</li>
+    <li><b>La Pigüa</b>, para deleitarse con mariscos frescos.</li>
+  </ul>
+
+  <h4><b>Si te quedas más días<b></h4>
+  <ul class="txt">
+    <li>Pueblos mágicos con mucho por descubrir : Izamal y Valladolid.</li>
+    <li>Zonas arqueológicas mayas : Chichén Itzá y Uxmal, nuestra favorita es la última.</li>
+    <li>Playas : Progreso es la más cercana y turística, para opciones más tranquilas, Celestún (paseo en lancha en manglares y se pueden ver flamingos), también Chicxulub y Telchac donde hay muchísimos clubs de playa.</li>
+  </ul>
+
+  <button class="o" data-close>Cerrar</button>
+</dialog>
+
+
+<dialog id="d1">
+  <h3>Transporte</h3>
+  <p>Veamos paso a paso :</p>
+
+  <h4><b>Desde Francia 🥐<b></h4>
+  <p>Puedes volar directo de París a <b>Cancún</b> con Air France (desde Charles de Gaulle) o con Air Caraïbes (desde Orly). Otra opción es hacer conexión en Ciudad de México y tomar un segundo vuelo directo a Mérida.
+</p>
+
+  <h4><b>Desde Costa Rica 🦥<b></h4>
+  <p>Te sugerimos Volaris que cuenta con vuelos directos San José–Cancún, de poco más de 2 horas.</p>
+  
+    <h4><b>Desde México 🌶<b>️</h4>
+  <p>Desde casi todos lados hay vuelos directos, búsquele jaja.</p>
+
+  <h4><b>De Cancún a Mérida ☀<b>️</h4>
+  <ul class="txt">
+    <li><a href="https://international.ado.com.mx/ado-bus/cancun-airport-to-merida?locale=es-MX">Autobús ADO</a> Excelente línea de autobús, hay salidas directas desde el aeropuerto de Cancún hasta el centro de Mérida- Terminal Paseo 60 recomendamos. El viaje dura entre 3,5 y 5 horas. </li>
+    <li><a href="https://www.trenmaya.gob.mx/">Tren Maya</a> Conecta la estación Cancún Aeropuerto a Mérida Teya ¡Ojo que la terminal queda en las afueras de Mérida!. El trayecto dura entre 3 y 3,5 horas con pocas salidas al día.</li>
+  <li><b>Renta de auto:</b> Gran idea para ser más libres, hay muchas opciones y se rentan desde el aeropuerto de Cancún.
+  </li>
+  </ul>
+  <p>Te recomendamos dejar buen margen entre tu vuelo y el tren o autobús, por si hay retrasos. Y en Mérida hay Uber, Taxi, Camiones así que es fácil moverse (:</p>
+
+  <h4><b>De Mérida a la Hacienda 🍾</b></h4>
+  <p>Dependiendo de los días y horarios de llegada, se tratará de ver un transporte para los invitados, haremos todo lo posible por organizarlo para que no se preocupen. ¡Cuéntanos tus fechas y vuelos!</p>
+
+  <button class="o" data-close>Cerrar</button>
+</dialog>
+
+
+<!-- MESA DE REGALOS -->
+<section id="regalos">
+  <div class="gift">
+    <h2>Mesa de regalos</h2>
+    <p>Tenerte con nosotros es el mejor regalo. Si deseas tener un detalle más, abrimos un fondo común para nuestro futuro hogar.</p>
+    <a class="btn" href="#" target="_blank" rel="noopener">Ir al fondo de regalos</a>
+  </div>
+</section>
+
+
+<section id="rsvp" class="clay">
+  <div class="rsvp">
+    <h2>¡Qué suerte tenerles!</h2>
+    <p class="lead" style="margin-bottom:0">
+      Aquí es el RSVP, confirmen su asistencia para que podamos esperarles como merecen.
+    </p>
+
+    <form id="f">
+
+      <label>Nombre y apellido
+        <input name="nombre" required autocomplete="name">
+      </label>
+
+      <label>¿Nos acompañas a celebrar?
+        <select name="asistencia" id="asistencia" required>
+          <option value="Sí, ¡ahí estaré!">Sí, ¡ahí estaré!</option>
+          <option value="No podré asistir">No podré asistir</option>
+        </select>
+      </label>
+
+      <!-- Preguntas visibles solamente si asiste -->
+      <div id="datosAsistencia">
+
+        <label>¿Tienes restricciones alimenticias?
+          <input name="restricciones_1" placeholder="Vegetariano, alergias, etc.">
+        </label>
+
+        <label>¿Llevas a tu acompañante (+1)?
+          <select name="acompa" id="acompa">
+            <option value="No por esta ocasión">No por esta ocasión</option>
+            <option value="Sí, claro">Sí, claro</option>
+          </select>
+        </label>
+
+        <!-- Datos del acompañante -->
+        <div id="datosAcompa" hidden>
+          <label>Nombre y apellido de tu acompañante
+            <input name="nombreacompa" autocomplete="off">
+          </label>
+
+          <label>¿Tu acompañante tiene restricciones alimenticias?
+            <input name="restriccionesAcompa" placeholder="Alergias, vegetariano, ninguna...">
+          </label>
+        </div>
+
+        <label>¿Cuántos niños te acompañan?
+          <select name="ninos" id="ninos">
+            <option value="0">0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+
+        <!-- Información de los niños -->
+        <div id="datosNinos" hidden>
+          <label>Indica los nombres y restricciones alimenticias de los niños, por favor
+            <input name="ninoinfo" placeholder="Nombre, alergias, intolerancias, ninguna">
+          </label>
+        </div>
+
+        <label>¿Les interesa hospedarse en la hacienda? (aprox. 110 USD/noche/2 px)
+          <select name="hacienda">
+            <option value="Sí, nos interesa">Sí, nos interesa</option>
+            <option value="No, gracias">No, gracias</option>
+            <option value="Me gustaría recibir más información">Me gustaría recibir más información</option>
+          </select>
+        </label>
+
+      </div>
+
+      <button type="submit">Enviar confirmación</button>
+    </form>
+
+    <p id="msg" role="status"></p>
+  </div>
+</section>
+
+
+<footer><div class="mono"><p>Mérida,<br>Yucatán</p><img alt="Monograma A y S" src="images/monograma.png"><p>07/08/2027</p></div></footer>
+```
