@@ -33,7 +33,7 @@ lang: fr
   <div class="story">
     <div class="story-content">
       <p>
-        Nous nous sommes rencontrés en 2019, entre études et projets d'avenir. Depuis, la vie nous a emmenés sur des chemins inattendus : des milliers de kilomètres sur la route jusqu'à construire notre vie à deux à Madagascar.
+        Notre histoire a commencé en 2019, pendant nos études, où est née une amitié très spéciale. Depuis, la vie nous a menés sur des chemins inattendus, faits de déménagements et d’aventures aux quatre coins du monde, jusqu’à ce que nous construisions notre vie à Madagascar.
       </p>
 
       <p>
@@ -141,7 +141,7 @@ lang: fr
 <div class="curtain curtain-recomendaciones">
 
   <div class="photo">
-    <div class="pic" style="--img: url('fotos/banda2.png')"></div>
+    <div class="pic" style="--img: url('fotos/banda2.jpg')"></div>
   </div>
 
   <div class="pan-space"></div>

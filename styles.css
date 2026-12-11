@@ -199,7 +199,13 @@ dialog ul.txt{list-style:disc;text-align:left;padding-left:1.3rem;margin:.6rem 0
 dialog ul.txt li{margin:.35rem 0;font-size:1.1rem;font-weight:300}
 
 /* mesa de regalos */
-.gift{background:var(--sheet);text-align:center;max-width:36rem;margin:0 auto}
+.verde{
+  background-color:var(--bg);
+  background-image:linear-gradient(rgba(163,180,151,.28),rgba(163,180,151,.28)),var(--sheet);
+  background-size:auto,512px 512px;
+}
+.gift{background:none;border:0;box-shadow:none;border-radius:0;padding:0}
+.gift{text-align:center;max-width:36rem;margin:0 auto}
 .gift p{margin:0 0 1.6rem;font-style:italic;font-weight:300}
 
 /* rsvp */
@@ -217,3 +223,18 @@ footer{text-align:center;padding:3.5rem 1.5rem 4.5rem;color:var(--terra)}
 .mono p:first-child{text-align:right}.mono p:last-child{text-align:left}
 footer em{font-family:"Pinyon Script",cursive;font-style:normal;font-size:2.8rem;color:var(--terra)}
 
+/* Idiomas */
+.lang{display:inline-flex;margin-left:clamp(.6rem,2vw,1.4rem);border:1px solid var(--blue);border-radius:999px;padding:2px}
+nav .lang a{padding:.1rem .75rem;border:0;border-radius:999px;font-size:.85rem;letter-spacing:.08em}
+nav .lang a.on{background:var(--blue);color:#fbf1e2}
+nav .lang a:not(.on):hover{background:rgba(63,122,120,.12)}
+
+/* Pantallas mas peques */
+@media (max-width:600px){
+  .hero{padding:2.5rem 1rem; background-position:center 25%}   /* mueve la foto: 0% = parte de arriba, 100% = abajo */
+  .arc{padding:3rem 1rem 2rem}                                 /* menos aire dentro del arco */
+  .inv{font-size:1rem}
+  .hero h1{font-size:2.9rem; margin:2.5rem 0 -.1em}            /* tamaño de los nombres y su distancia al .inv */
+  .when{font-size:1.2rem}
+  .place{font-size:1rem}
+}

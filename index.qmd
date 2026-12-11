@@ -6,7 +6,15 @@ lang: es
 ```{=html}
 <!--  MENÚ  -->
 <nav aria-label="Menú">
-  <a href="#inicio">Inicio</a><a href="#detalles">Detalles</a><a href="#recomendaciones">Recomendaciones</a><a href="#regalos">Mesa de regalos</a><a href="#rsvp">RSVP</a>
+  <a href="#inicio">Inicio</a>
+  <a href="#detalles">Detalles</a>
+  <a href="#recomendaciones">Recomendaciones</a>
+  <a href="#regalos">Mesa de regalos</a>
+  <a href="#rsvp">RSVP</a>
+   <span class="lang" role="group" aria-label="Idioma / Langue">
+  <a class="on" href="index.html" hreflang="es" aria-current="true">ES</a>
+  <a href="fr/index.html" hreflang="fr">FR</a>
+  </span>
 </nav>
 
 <!-- Foto de portada -->
@@ -26,7 +34,7 @@ lang: es
 
     <div class="story-content">
       <p>
-        Nos conocimos en 2019, entre estudios y sueños por descubrir.              Desde entonces, la vida nos ha llevado por caminos inesperados:            viajes por carretera, una pandemia que nos acercó aún más y una            vida en Madagascar.
+       Nuestra historia empezó en 2019 entre estudios, donde nació una amistad muy especial. Desde entonces, la vida nos ha llevado por caminos inesperados, llenos de mudanzas y aventuras por distintos rincones, hasta llegar a formar un hogar en Madagascar.
       </p>
 
       <p>
@@ -100,7 +108,7 @@ lang: es
 <div class="curtain curtain-recomendaciones">
 
   <div class="photo">
-    <div class="pic" style="--img: url('fotos/banda2.png')"></div>
+    <div class="pic" style="--img: url('fotos/banda2.jpg')"></div>
   </div>
 
   <div class="pan-space"></div>
@@ -227,7 +235,7 @@ lang: es
 
 
 <!-- MESA DE REGALOS -->
-<section id="regalos">
+<section id="regalos" class="verde">
   <div class="gift">
     <h2>Mesa de regalos</h2>
     <p>Tenerte con nosotros es el mejor regalo. Si deseas tener un detalle más, abrimos un fondo común para nuestro futuro hogar.</p>
