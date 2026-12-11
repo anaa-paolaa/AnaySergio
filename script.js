@@ -32,7 +32,9 @@ document.querySelectorAll("dialog").forEach(function(d){ d.addEventListener("cli
 // RSVP → Google Forms (los datos se cambian en config.js)
 
 document.addEventListener("DOMContentLoaded", function () {
-
+  const idioma = document.documentElement.lang;
+  const esFrances = idioma.startsWith("fr");
+  
   const form = document.getElementById("f");
   if (!form) return;
 
@@ -115,7 +117,9 @@ function actualizarFormulario() {
     };
 
     if (!GF.url) {
-      msg.textContent = "Modo de prueba: el formulario aún no está conectado.";
+      msg.textContent = esFrances
+      ? "Mode test : le formulaire n'est pas encore connecté."
+      : "Modo de prueba: el formulario aún no está conectado.";
       return;
     }
 
@@ -133,7 +137,7 @@ const paginas = asistencia.value === "Sí, ¡ahí estaré!"
 
 body.append("pageHistory", paginas);
 
-    msg.textContent = "Enviando…";
+   msg.textContent = esFrances ? "Envoi en cours…" : "Enviando…";
 
     fetch(GF.url, {
       method: "POST",
@@ -141,12 +145,16 @@ body.append("pageHistory", paginas);
       body: body
     })
     .then(function () {
-      msg.textContent = "¡Gracias! Recibimos tu respuesta.";
+      msg.textContent = esFrances
+      ? "Merci ! Nous avons bien reçu votre réponse."
+      : "¡Gracias! Recibimos tu respuesta.";
       form.reset();
       actualizarFormulario();
     })
     .catch(function () {
-      msg.textContent = "No se pudo enviar. Inténtalo de nuevo.";
+      msg.textContent = esFrances
+      ? "L'envoi a échoué. Veuillez réessayer."
+      : "No se pudo enviar. Inténtalo de nuevo.";
     });
 
   });

@@ -6,7 +6,10 @@ project:
     - fotos
     - config.js
     - script.js
-
+    
+website:
+  navbar: {}
+  
 format:
   html:
     theme: none             
@@ -14,3 +17,13 @@ format:
     css: styles.css
     include-in-header: header.html
     include-after-body: scripts.html
+    
+babelquarto:
+  languagelinks: navbar
+  languagecodes:
+    - name: es
+      text: Español
+    - name: fr
+      text: Français
+  mainlanguage: es
+  languages: ['fr']

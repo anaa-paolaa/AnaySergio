@@ -1,9 +1,0 @@
-Pon aquí tus fotos con estos nombres (horizontales, unos 2000 px de ancho, JPG):
-
-  portada.jpg   foto de la banda de inicio
-  banda1.jpg    primera banda de foto (la tapa "Te esperamos")
-  banda2.jpg    segunda banda de foto (la tapa "Recomendaciones")
-
-Los tres arcos de "Nosotros" se editan en index.qmd: cambia el texto de cada
-<div class="sl"> por <img src="fotos/01.jpg" alt="descripción"> y agrega las que quieras.
-Conviene reducirlas a ~1600 px de ancho para que la página cargue rápido.

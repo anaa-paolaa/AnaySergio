@@ -46,13 +46,13 @@ lang: fr
 
      <figure class="win story-arch">
       <div class="sl on">
-        <img src="fotos/01.jpg" alt="Ana et Sergio">
+        <img src="fotos/01.JPG" alt="Ana et Sergio">
       </div>
       <div class="sl">
-        <img src="fotos/02.jpg" alt="Une aventure à deux">
+        <img src="fotos/02.JPG" alt="Une aventure à deux">
       </div>
       <div class="sl">
-        <img src="fotos/03.jpg" alt="Nos voyages">
+        <img src="fotos/03.JPG" alt="Nos voyages">
       </div>
     </figure>
   </div>
